@@ -16,8 +16,11 @@ Note your job number.  Track status and see accounting (long):
     squeue | grep <username>
     sacct -l -j <job number> > file
 
+Put your `.tv_threshold_settings` in your home path.
+
 Calculate differences using Slurm:
 
     sbatch sbatch_ddiff_tv.bash
 
+Track and see accounting.
 
