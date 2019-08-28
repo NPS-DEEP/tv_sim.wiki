@@ -1,14 +1,14 @@
 Generate the dataset on HPC using Slurm.
 
-Start with data files in /<path>/<file family>/files
+Start with data files in `/<path>/<file family>/files`
 
-Remove any previous .tv files in /<path>/<file family>/files/*.tv
+Remove any previous `.tv` files in `/<path>/<file family>/files/*.tv`
 
 In following adjust paths as necessary.
 
-Calculate .tv files using Slurm:
+Calculate `.tv` files using Slurm:
 
-    cd sbatch
+    cd ~/work/gits/tv_sim/sbatch
     sbatch sbatch_calc_tv.bash
 
 Note your job number.  Track status and see accounting (long):
