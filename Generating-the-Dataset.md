@@ -22,6 +22,8 @@ Remove any previous `tv_files/*.tv` files from smallwork.
 
 Copy `.tv` files to one directory using python3.6 and `sbatch_prep/md5copy.py`.
 
+Check that there are 1,294 of them (not 1,139?).
+
 # ddiff
 
 Put your `.tv_threshold_settings` in your home path.
