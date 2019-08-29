@@ -20,7 +20,7 @@ Note your job number.  Track status and see accounting (long):
 
 Remove any previous `tv_files/*.tv` files from smallwork.
 
-Copy `.tv` files to one directory using 
+Copy `.tv` files to one directory using python3.6 and `sbatch_prep/md5copy.py`.
 
 # ddiff
 
