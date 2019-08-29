@@ -1,5 +1,7 @@
 Generate the dataset on HPC using Slurm.
 
+# Texture Vectors
+
 Start with data files in `/<path>/<file family>/files`
 
 Remove any previous `.tv` files in `/<path>/<file family>/files/*.tv`
@@ -15,6 +17,12 @@ Note your job number.  Track status and see accounting (long):
 
     squeue | grep <username>
     sacct -l -j <job number> > file
+
+Remove any previous `tv_files/*.tv` files from smallwork.
+
+Copy `.tv` files to one directory using 
+
+# ddiff
 
 Put your `.tv_threshold_settings` in your home path.
 
