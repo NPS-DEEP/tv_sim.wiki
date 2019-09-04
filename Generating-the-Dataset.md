@@ -13,10 +13,11 @@ Calculate `.tv` files using Slurm:
     cd ~/work/gits/tv_sim/sbatch
     sbatch sbatch_calc_tv.bash
 
-Note your job number.  Track status and see accounting (long):
+Note your job number.  Track status, see accounting (long), abort:
 
     squeue | grep <username>
     sacct -l -j <job number> > file
+    scancel <job number>
 
 Also view sbatch output.
 
