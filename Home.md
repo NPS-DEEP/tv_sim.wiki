@@ -20,7 +20,7 @@ Tools require **Python3**, **numpy**, **scipy**, and **PyQt5**:
 
     python3 -m pip install PyQt5 numpy scipy
 
-# Screenshot
+# Example Screenshot
 Here is an example texture-vector similarity comparison between two similar files:
 
 ![Similarity graph](https://github.com/NPS-DEEP/tv_sim/blob/master/doc/tv_graph_326_310.png)
