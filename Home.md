@@ -22,10 +22,14 @@ Tools require **Python3**, **numpy**, **scipy**, and **PyQt5**:
 # References
 See "Using Texture Vector Analysis to Identify File Similarity" for details.
 
-# Example Screenshot
+# Example Graphs
 Here is an example texture-vector similarity comparison between two similar files:
 
-![Similarity graph](https://github.com/NPS-DEEP/tv_sim/blob/master/doc/tv_graph_326_310.png)
+![Texture-vector similarity](https://github.com/NPS-DEEP/tv_sim/blob/master/doc/tv_graph_326_310.png)
+
+Here is an example similarity graph showing similarity across a number of similar files.
+
+![Similarity graph](https://github.com/NPS-DEEP/tv_sim/blob/master/doc/tv_browser_graph_410.png)
 
 # Repository Contents
 * Directory `python` contains the TV tools and generated data.
