@@ -4,9 +4,8 @@ This repository provides tools and example data useful for identifying similarit
 
 * The `calc_tv.py` tool for calculating texture vector data for files.
 * The `tv.py` GUI for observing texture similarity between files.
-* The `tv_browser.py` tool and datasets for observing similarity in sample data containing executable code.
-
-See "Using Texture Vector Analysis to Identify File Similarity" for details.
+* The `tv_browser.py` tool for browsing similarity characteristics between files in the dataset
+* The dataset of over 1,000 texture-vector files calculated from executable code extracted from used disk drives.
 
 # Download
 Clone from GitHub:
@@ -20,7 +19,19 @@ Tools require **Python3**, **numpy**, **scipy**, and **PyQt5**:
 
     python3 -m pip install PyQt5 numpy scipy
 
+# References
+See "Using Texture Vector Analysis to Identify File Similarity" for details.
+
 # Example Screenshot
 Here is an example texture-vector similarity comparison between two similar files:
 
 ![Similarity graph](https://github.com/NPS-DEEP/tv_sim/blob/master/doc/tv_graph_326_310.png)
+
+# Repository Contents
+* Directory `python` contains the TV tools and generated data.
+* Directory `sbatch_500` contains sbatch code for crating the generated data.
+* Directory `sbatch_prep` contains programs used for crating the generated data.
+* Directory `data` contains the texture-vector and similarity-graph data.
+* Directory `statistics` contains programs used to generate graph and table statistics from the generated data.
+* Directory `doc` contains miscellaneous documentation.
+
