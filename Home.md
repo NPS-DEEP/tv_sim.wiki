@@ -14,6 +14,8 @@ Clone from GitHub:
     cd ~/gits
     git clone https://github.com/NPS-DEEP/tv_sim
 
+RSA users may prefer: `git clone git@github.com:NPS-DEEP/tv_sim.git`.
+
 # Dependencies
 Tools require **Python3**, **numpy**, **scipy**, and **PyQt5**:
 
