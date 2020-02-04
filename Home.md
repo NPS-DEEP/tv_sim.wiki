@@ -19,7 +19,11 @@ RSA users may prefer: `git clone git@github.com:NPS-DEEP/tv_sim.git`.
 # Dependencies
 Tools require **Python3**, **numpy**, **scipy**, and **PyQt5**:
 
+    sudo apt update
+    sudo apt install python3-pip
     python3 -m pip install PyQt5 numpy scipy
+
+The statistics module requires matplotlib and Pandas.
 
 # References
 See "Using Texture Vector Analysis to Identify File Similarity" for details.
